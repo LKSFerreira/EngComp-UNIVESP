@@ -1,53 +1,56 @@
-# DPA005 — Disciplina Paulista de Acessibilidade e Inclusão
+# Disciplina Paulista de Acessibilidade e Inclusão - DPA005 - Turma 001
 
-> **Código:** DPA005 / DPA001 | **Semestre:** 1º Semestre | **Universidade Virtual do Estado de São Paulo (UNIVESP)**
-> 
-> **Certificação:** Disponível no Ambiente Virtual de Aprendizagem (AVA) após conclusão das atividades obrigatórias e alcance da nota mínima.
-
----
-
-## 🎯 Visão Geral da Disciplina
-
-A disciplina aborda a formação cidadã e profissional em acessibilidade, inclusão e direitos humanos, capacitando o futuro engenheiro a compreender as barreiras sociais, os marcos legais, a tecnologia assistiva e os princípios de desenho universal.
+> **Instituição:** Universidade Virtual do Estado de São Paulo (UNIVESP)
+> **Código Moodle:** `DPA005-2026S2B1-T001` | **Ambiente Virtual de Aprendizagem (AVA):** [Abrir disciplina](https://ava.univesp.br/course/view.php?id=20129)
+> **Última sincronização:** 09/12/2026 00:51 (modo: `completo`)
 
 ---
 
-## 📅 Estrutura e Cronograma das Semanas
+## Estrutura da Disciplina
 
-| Semana | Título / Tema Principal | Disponibilidade AVA | Status |
-| :---: | :--- | :---: | :---: |
-| **[Semana 01](semana-01/semana-01.md)** | Introdução à Acessibilidade e Inclusão | Liberada | 🟡 Em Andamento |
-| **[Semana 02](semana-02/semana-02.md)** | Fundamentos Históricos, Legais e Conceituais da Inclusão | Liberada | ⚪ A Fazer |
-| **[Semana 03](semana-03/semana-03.md)** | Deficiência e Capacitismo | Liberada | ⚪ A Fazer |
-| **[Semana 04](semana-04/semana-04.md)** | Acessibilidade | 09/11/2026 | 🔒 Aguardando AVA |
-| **[Semana 05](semana-05/semana-05.md)** | Tecnologias Assistivas | 16/11/2026 | 🔒 Aguardando AVA |
-| **[Semana 06](semana-06/semana-06.md)** | Desenho Universal para Aprendizagem (DUA) | 23/11/2026 | 🔒 Aguardando AVA |
-| **[Semana 07](semana-07/semana-07.md)** | Ampliando Conhecimento sobre Acessibilidade e Inclusão | 30/11/2026 | 🔒 Aguardando AVA |
-| **[Semana 08](semana-08/semana-08.md)** | Revisão Geral dos Conteúdos | 07/12/2026 | 🔒 Aguardando AVA |
+- `geral/` — Avisos, apresentação, plano de ensino, referências, gabarito, avaliação da disciplina e certificado.
+- `semana-01/` a `semana-08/` — Cada semana concentra `conteudo.md` (extraído do AVA), `atividade.md` (regras da atividade avaliativa), `caderno.md` (suas anotações e *Active Recall*) e `anexos/` (arquivos em Portable Document Format (PDF)).
 
 ---
 
-## 📝 Atividades Avaliativas e Fóruns
+## Semanas e Atividades
 
-| Módulo / Atividade | Tipo | Semana | Status |
-| :--- | :---: | :---: | :---: |
-| Fórum Temático 1 | Discussão | Semana 01 | ⚪ Pendente |
-| 1ª Atividade Avaliativa | Questionário AVA | Semana 01 | ⚪ Pendente |
-| Fórum Temático 2 | Discussão | Semana 02 | ⚪ Pendente |
-| 2ª Atividade Avaliativa | Questionário AVA | Semana 02 | ⚪ Pendente |
-| Fórum Temático 3 | Discussão | Semana 03 | ⚪ Pendente |
-| 3ª Atividade Avaliativa | Questionário AVA | Semana 03 | ⚪ Pendente |
-| 4ª a 8ª Atividades Avaliativas | Questionários AVA | Semanas 04 a 08 | 🔒 A Liberar |
-| Avaliação da Disciplina | Formulário | Final | ⚪ Pendente |
+| Semana | Tema | Conteúdo | Atividade | Caderno | AVA |
+| :---: | :--- | :---: | :---: | :---: | :---: |
+| **01** | Introdução | [Ler](semana-01/conteudo.md) | [Ver](semana-01/atividade.md) | [Estudar](semana-01/caderno.md) | [Aula](https://ava.univesp.br/mod/page/view.php?id=292630) · [Quiz](https://ava.univesp.br/mod/quiz/view.php?id=292647) |
+| **02** | Fundamentos Históricos, Legais e Conceituais da Inclusão | [Ler](semana-02/conteudo.md) | [Ver](semana-02/atividade.md) | [Estudar](semana-02/caderno.md) | [Aula](https://ava.univesp.br/mod/page/view.php?id=292631) · [Quiz](https://ava.univesp.br/mod/quiz/view.php?id=292648) |
+| **03** | Deficiência e capacitismo | [Ler](semana-03/conteudo.md) | [Ver](semana-03/atividade.md) | [Estudar](semana-03/caderno.md) | [Aula](https://ava.univesp.br/mod/page/view.php?id=292632) · [Quiz](https://ava.univesp.br/mod/quiz/view.php?id=292649) |
+| **04** | Acessibilidade | [Ler](semana-04/conteudo.md) | [Ver](semana-04/atividade.md) | [Estudar](semana-04/caderno.md) | [Aula](https://ava.univesp.br/mod/page/view.php?id=292633) · [Quiz](https://ava.univesp.br/mod/quiz/view.php?id=292650) |
+| **05** | Tecnologias Assistivas | [Ler](semana-05/conteudo.md) | [Ver](semana-05/atividade.md) | [Estudar](semana-05/caderno.md) | [Aula](https://ava.univesp.br/mod/page/view.php?id=292634) · [Quiz](https://ava.univesp.br/mod/quiz/view.php?id=292651) |
+| **06** | Desenho Universal para Aprendizagem (DUA) | [Ler](semana-06/conteudo.md) | [Ver](semana-06/atividade.md) | [Estudar](semana-06/caderno.md) | [Aula](https://ava.univesp.br/mod/page/view.php?id=292635) · [Quiz](https://ava.univesp.br/mod/quiz/view.php?id=292652) |
+| **07** | Ampliando conhecimento sobre acessibilidade e inclusão | [Ler](semana-07/conteudo.md) | [Ver](semana-07/atividade.md) | [Estudar](semana-07/caderno.md) | [Aula](https://ava.univesp.br/mod/page/view.php?id=292636) · [Quiz](https://ava.univesp.br/mod/quiz/view.php?id=292653) |
+| **08** | Revisão | [Ler](semana-08/conteudo.md) | [Ver](semana-08/atividade.md) | [Estudar](semana-08/caderno.md) | [Aula](https://ava.univesp.br/mod/page/view.php?id=292637) · [Quiz](https://ava.univesp.br/mod/quiz/view.php?id=292654) |
 
 ---
 
-## ⚡ Plano Estratégico de Estudos (Recuperação sem Sobrecarga)
+## Documentos Gerais (`geral/`)
 
-1. **Meta Imediata (Bloco Liberado: Semanas 1 a 3):**
-   - **Semana 01:** Alinhar conceitos iniciais e responder à 1ª Atividade Avaliativa.
-   - **Semana 02:** Focar no marco histórico/legal e realizar a 2ª Atividade Avaliativa.
-   - **Semana 03:** Compreender as raízes do capacitismo e concluir a 3ª Atividade Avaliativa.
-2. **Método de Retenção Ativa:**
-   - Cada semana conta com arquivo template estruturado em **Active Recall**, **Resumo em 5 frases** e **Conexões Práticas**.
+| Documento | Arquivo Local | Link no AVA |
+| :--- | :--- | :---: |
+| Avisos | [geral/avisos.md](geral/avisos.md) | [Abrir](https://ava.univesp.br/mod/forum/view.php?id=292625) |
+| Apresentação da disciplina | [geral/apresentacao-da-disciplina.md](geral/apresentacao-da-disciplina.md) | [Abrir](https://ava.univesp.br/mod/page/view.php?id=292626) |
+| Plano de Ensino Oficial | [geral/plano-de-ensino.md](geral/plano-de-ensino.md) | — |
+| Referências da disciplina | [geral/referencias-da-disciplina.md](geral/referencias-da-disciplina.md) | [Abrir](https://ava.univesp.br/mod/page/view.php?id=292627) |
+| Gabarito das atividades | [geral/gabarito-das-atividades.md](geral/gabarito-das-atividades.md) | [Abrir](https://ava.univesp.br/mod/url/view.php?id=292629) |
+| Avaliação da disciplina DPA001 | [geral/avaliacao-da-disciplina.md](geral/avaliacao-da-disciplina.md) | [Abrir](https://ava.univesp.br/mod/url/view.php?id=292638) |
+| Certificado | [geral/certificado.md](geral/certificado.md) | [Abrir](https://ava.univesp.br/mod/coursecertificate/view.php?id=292655) |
 
+---
+
+## Como Atualizar via `uv`
+
+```bash
+# Extrair apenas o piloto (geral + semana-01)
+uv run tools/extrair_ava.py --modo piloto
+
+# Extrair semanas específicas (exemplo: semanas 2 a 8)
+uv run tools/extrair_ava.py --modo semanas --semanas 2-8
+
+# Extrair toda a disciplina completa
+uv run tools/extrair_ava.py --modo completo
+```
