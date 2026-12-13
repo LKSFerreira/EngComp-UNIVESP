@@ -15,5 +15,6 @@
 ---
 
 ## 3. ✍️ Atividade Avaliativa da Semana 07
-*(A preencher após liberação e resolução)*
+* **Status:** Concluída na Tentativa 1 em 13/12/2026 — **10,00 / 10,00 (100%)**.
+* **Registro completo e gabarito comentado:** ver [atividade.md](atividade.md).
 

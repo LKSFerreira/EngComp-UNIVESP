@@ -16,5 +16,6 @@
 ---
 
 ## 3. ✍️ Atividade Avaliativa da Semana 04
-*(A preencher após liberação e resolução)*
+* **Status:** Concluída na Tentativa 2 em 12/12/2026 — **10,00 / 10,00 (100%)** *(Tentativa 1: 8,00 / 10,00)*.
+* **Registro completo e gabarito comentado:** ver [atividade.md](atividade.md).
 

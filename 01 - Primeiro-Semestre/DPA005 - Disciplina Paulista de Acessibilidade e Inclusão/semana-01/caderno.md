@@ -42,5 +42,6 @@
 ---
 
 ## 6. ✍️ Atividade Avaliativa da Semana 01
-* Registro das questões resolvidas e gabarito comentado da 1ª Atividade Avaliativa.
+* **Status:** Concluída na Tentativa 1 em 11/12/2026 — **10,00 / 10,00 (100%)**.
+* **Registro completo e gabarito comentado:** ver [atividade.md](atividade.md).
 

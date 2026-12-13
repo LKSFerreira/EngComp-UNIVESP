@@ -42,5 +42,6 @@
 ---
 
 ## 6. ✍️ Atividade Avaliativa da Semana 03
-* Registro das questões resolvidas e gabarito comentado da 3ª Atividade Avaliativa.
+* **Status:** Concluída na Tentativa 1 em 12/12/2026 — **10,00 / 10,00 (100%)**.
+* **Registro completo e gabarito comentado:** ver [atividade.md](atividade.md).
 
