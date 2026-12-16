@@ -72,13 +72,13 @@ O espaço virtual da disciplina no AVA é organizado em **duas grandes partes**:
 
 | Quinzena | Tema Principal | Início | Prazo M4 (Liberar Grupo) | Término | Status | Caderno de Estudos |
 |:--------:|----------------|:------:|:-----------------------:|:-------:|:------:|:------------------:|
-| **Q1** | Apresentação e Fundamentos da IA | **20/07** | **26/07 (23h59)** | **02/08** | 🟢 Completa | [Quinzena 01](<./COM170 - Disciplina/quinzena-01/quinzena-01.md>) |
-| **Q2** | Prompts e Escrita Acadêmica com IA | 03/08 | **09/08 (23h59)** | 16/08 | 🟢 Completa | [Quinzena 02](<./COM170 - Disciplina/quinzena-02/quinzena-02.md>) |
-| **Q3** | Pesquisa, Leitura Mediada e Integridade | 17/08 | **23/08 (23h59)** | 30/08 | 🔵 Em andamento | [Quinzena 03](<./COM170 - Disciplina/quinzena-03/quinzena-03.md>) |
-| **Q4** | IA na Gestão de Estudos e Autonomia | 31/08 | **06/09 (23h59)** | 13/09 | ⚫ Pendente | [Quinzena 04](<./COM170 - Disciplina/quinzena-04/quinzena-04.md>) |
-| **Q5** | Aprendizagem de Línguas Estrangeiras | 14/09 | **20/09 (23h59)** | 27/09 | ⚫ Pendente | [Quinzena 05](<./COM170 - Disciplina/quinzena-05/quinzena-05.md>) |
-| **Q6** | Análise Crítica e Desafios Étimos da IA | 28/09 | **04/10 (23h59)** | 11/10 | ⚫ Pendente | [Quinzena 06](<./COM170 - Disciplina/quinzena-06/quinzena-06.md>) |
-| **Q7** | Projetos Práticos Assistidos por IA | 12/10 | **18/10 (23h59)** | 25/10 | ⚫ Pendente | [Quinzena 07](<./COM170 - Disciplina/quinzena-07/quinzena-07.md>) |
-| **Q8** | Síntese Final e Avaliação da Disciplina | 26/10 | **01/11 (23h59)** | 08/11 | ⚫ Pendente | [Quinzena 08](<./COM170 - Disciplina/quinzena-08/quinzena-08.md>) |
+| **Q1** | O que é (e o que não é) IA | **20/07** | **26/07 (23h59)** | **02/08** | 🟢 Completa | [Quinzena 01](<./COM170 - Disciplina/quinzena-01/quinzena-01.md>) |
+| **Q2** | Por dentro dos Modelos de Linguagem de Grande Escala (LLMs): a metacognição da alucinação | 03/08 | **09/08 (23h59)** | 16/08 | 🟢 Completa | [Quinzena 02](<./COM170 - Disciplina/quinzena-02/quinzena-02.md>) |
+| **Q3** | Competências em transformação: o que fica, o que muda, o que surge | 17/08 | **23/08 (23h59)** | 30/08 | 🟢 Completa | [Quinzena 03](<./COM170 - Disciplina/quinzena-03/quinzena-03.md>) |
+| **Q4** | Engenharia de contexto como metodologia estruturada de pensamento | 31/08 | **06/09 (23h59)** | 13/09 | 🟢 Completa | [Quinzena 04](<./COM170 - Disciplina/quinzena-04/quinzena-04.md>) |
+| **Q5** | IA na prática acadêmica | 14/09 | **20/09 (23h59)** | 27/09 | 🟢 Completa | [Quinzena 05](<./COM170 - Disciplina/quinzena-05/quinzena-05.md>) |
+| **Q6** | Ética como estrutura | 28/09 | **04/10 (23h59)** | 11/10 | 🟢 Completa | [Quinzena 06](<./COM170 - Disciplina/quinzena-06/quinzena-06.md>) |
+| **Q7** | Autoria assistida | 12/10 | **18/10 (23h59)** | 25/10 | 🟢 Completa | [Quinzena 07](<./COM170 - Disciplina/quinzena-07/quinzena-07.md>) |
+| **Q8** | Revisão e preparação para a prova | 26/10 | — (questionário até **20/11 23h59**) | 20/11 | 🟢 Completa | [Quinzena 08](<./COM170 - Disciplina/quinzena-08/quinzena-08.md>) |
 
 > **Legenda:** ⚫ Pendente | 🔵 Em andamento | 🟢 Completa
