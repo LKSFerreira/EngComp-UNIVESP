@@ -41,7 +41,7 @@ O espaço virtual da disciplina no AVA é organizado em **duas grandes partes**:
 
 | Componente | Peso | Nota | Status |
 |------------|------|------|--------|
-| Atividades Semanais (AVA) | 40% | — | Pendente |
+| Atividades Semanais (AVA) | 40% | — | Concluídas |
 | Prova Presencial | 60% | — | Pendente |
 | **Média Final** | **100%** | **—** | **—** |
 
@@ -52,7 +52,7 @@ O espaço virtual da disciplina no AVA é organizado em **duas grandes partes**:
 ## 📈 Progresso
 
 ```
-[█████               ] 25%
+[████████████████████] 100%
 ```
 
 ---
