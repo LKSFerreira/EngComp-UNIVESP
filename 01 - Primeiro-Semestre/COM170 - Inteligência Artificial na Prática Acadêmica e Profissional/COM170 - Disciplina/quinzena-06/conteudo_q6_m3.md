@@ -25,11 +25,12 @@ Instituições de pesquisa e agências de fomento - como o Conselho Nacional de 
 
 ### 🎥 Videoaula 3: A linha que fica com você
 * **Acesso:** [Assistir no YouTube (10 min)](https://www.youtube.com/watch?v=tuLJmsCTfTs)
+* **Versão com Libras:** [Assistir no YouTube (versão com Libras)](https://www.youtube.com/watch?v=xNJUAh1cBM4)
 * **Tema central:** A análise de um artigo científico retratado por periódico acadêmico de renome e a constatação do que a declaração de uso resolve (rastreabilidade) e do que permanece sob responsabilidade exclusiva de quem assina (a veracidade do conteúdo).
 
 ### 📚 Material de Apoio Oficial
 * **E-book (Versão Visual):** [Q6_M3-E-book.pdf](./Q6_M3-E-book.pdf) *(Produzido com Inteligência Artificial - ChatGPT 5.5)*
-* **Apostila (Versão Acessível):** [COM170_apostila_quinzena6_M3.pdf](./COM170_apostila_quinzena6_M3.pdf)
+* **Apostila (Versão Acessível):** [COM170_apostila_quinzena6_M3.pdf](./COM170_apostila_quinzena6_M3.pdf) │ **Texto completo:** [material_base_q6_m3.md](./material_base_q6_m3.md)
 
 ---
 

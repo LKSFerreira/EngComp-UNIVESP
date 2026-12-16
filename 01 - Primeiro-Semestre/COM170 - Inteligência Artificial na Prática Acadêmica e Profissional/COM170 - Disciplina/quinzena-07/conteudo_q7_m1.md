@@ -25,7 +25,7 @@ Este módulo dá nome a esse texto e ensina a reconhecê-lo pela forma, sem tent
 
 ### 📚 Material de Apoio Oficial
 * **E-book (Versão Visual):** [Q7_M1-E-book.pdf](./Q7_M1-E-book.pdf) *(Produzido com Inteligência Artificial - ChatGPT 5.5)*
-* **Apostila (Versão Acessível):** [COM170_apostila_quinzena7_M1.pdf](./COM170_apostila_quinzena7_M1.pdf)
+* **Apostila (Versão Acessível):** [COM170_apostila_quinzena7_M1.pdf](./COM170_apostila_quinzena7_M1.pdf) │ **Texto completo:** [material_base_q7_m1.md](./material_base_q7_m1.md)
 
 ---
 

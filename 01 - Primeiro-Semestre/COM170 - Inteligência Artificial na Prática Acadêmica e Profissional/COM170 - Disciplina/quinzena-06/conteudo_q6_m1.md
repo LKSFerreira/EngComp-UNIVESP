@@ -24,11 +24,12 @@ Alguém definiu esse critério, e essa escolha técnica carrega consequências p
 
 ### 🎥 Videoaula 1: Quando o critério é de outra pessoa
 * **Acesso:** [Assistir no YouTube (10 min)](https://www.youtube.com/watch?v=5fF6wuQewxY)
+* **Versão com Libras:** [Assistir no YouTube (versão com Libras)](https://www.youtube.com/watch?v=hoaZBQmZmKw)
 * **Tema central:** O caso de uma plataforma de streaming/vídeo que alterou subitamente o critério do algoritmo de recomendação, e a investigação subsequente: *qual era o critério de fato e quem foi impactado?*
 
 ### 📚 Material de Apoio Oficial
 * **E-book (Versão Visual):** [Q6_M1-E-book.pdf](./Q6_M1-E-book.pdf) *(Produzido com Inteligência Artificial - ChatGPT 5.5)*
-* **Apostila (Versão Acessível):** [COM170_apostila_quinzena6_M1.pdf](./COM170_apostila_quinzena6_M1.pdf)
+* **Apostila (Versão Acessível):** [COM170_apostila_quinzena6_M1.pdf](./COM170_apostila_quinzena6_M1.pdf) │ **Texto completo:** [material_base_q6_m1.md](./material_base_q6_m1.md)
 
 ---
 

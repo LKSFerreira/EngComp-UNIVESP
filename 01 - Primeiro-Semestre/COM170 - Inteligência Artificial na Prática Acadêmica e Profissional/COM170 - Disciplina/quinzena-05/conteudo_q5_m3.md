@@ -21,12 +21,13 @@ Abre-se também uma reflexão ética essencial a partir de casos reais: quando u
 
 ### 🎥 Videoaula 3: A referência que existe e mesmo assim está errada
 * **Acesso:** [Assistir no YouTube (12 min)](https://www.youtube.com/watch?v=7sG6MeUK2k4)
+* **Versão com Libras:** [Assistir no YouTube (versão com Libras)](https://www.youtube.com/watch?v=LosMkapjVs0)
 * **Tema central:** Um fato datado abre a aula: a retratação, em dezembro de 2025, de um artigo com referências geradas por IA que simplesmente não existiam.
 * **Aspectos abordados:** A anatomia de uma referência fabricada, os riscos da validação superficial e a responsabilidade autoral coletiva.
 
 ### 📚 Material de Apoio Oficial
 * **E-book (Versão Visual):** [Q5_M3-E-book.pdf](./Q5_M3-E-book.pdf) *(Produzido com IA - ChatGPT 5.5)*
-* **Apostila (Versão Acessível):** [COM170_apostila_quinzena5_M3.pdf](./COM170_apostila_quinzena5_M3.pdf)
+* **Apostila (Versão Acessível):** [COM170_apostila_quinzena5_M3.pdf](./COM170_apostila_quinzena5_M3.pdf) │ **Texto completo:** [material_base_q5_m3.md](./material_base_q5_m3.md)
 
 ---
 

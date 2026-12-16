@@ -1,4 +1,4 @@
-# Quinzena 03 - Pesquisa, Leitura Mediada e Integridade
+# Quinzena 03 - Competências em Transformação: o que Fica, o que Muda, o que Surge
 
 > 🚨 **PRAZO DA ATIVIDADE INDIVIDUAL (MÓDULO 4):** **DOMINGO, 23 DE AGOSTO DE 2026 (23/08/2026) ÀS 23H59**  
 > 💡 _Entregar a sua atividade individual no prazo é o que DESBLOQUEIA a sua participação no Trabalho em Grupo (Módulo 7)._  
@@ -73,10 +73,10 @@ Após realizar as leituras e assistir as videoaulas, feche tudo e responda:
 ## 5. Leituras e Material de Apoio
 
 * **E-books Oficiais UNIVESP:**
-  * [E-book Módulo 1](./Q3_M1-E-book.pdf) │ [Apostila M1](./COM170_apostila_quinzena3_M1.pdf)
-  * [E-book Módulo 2](./Q3_M2-E-book.pdf) │ [Apostila M2](./COM170_apostila_quinzena3_M2.pdf)
-  * [E-book Módulo 3](./Q3_M3-E-book.pdf) │ [Apostila M3](./COM170_apostila_quinzena3_M3.pdf)
-  * [E-book Módulo 4](./Q3_M4-E-book.pdf) │ [Apostila M4](./COM170_apostila_quinzena3_M4.pdf)
+  * [E-book Módulo 1](./Q3_M1-E-book.pdf) │ [Apostila M1](./COM170_apostila_quinzena3_M1.pdf) │ [Texto completo](./material_base_q3_m1.md)
+  * [E-book Módulo 2](./Q3_M2-E-book.pdf) │ [Apostila M2](./COM170_apostila_quinzena3_M2.pdf) │ [Texto completo](./material_base_q3_m2.md)
+  * [E-book Módulo 3](./Q3_M3-E-book.pdf) │ [Apostila M3](./COM170_apostila_quinzena3_M3.pdf) │ [Texto completo](./material_base_q3_m3.md)
+  * [E-book Módulo 4](./Q3_M4-E-book.pdf) │ [Apostila M4](./COM170_apostila_quinzena3_M4.pdf) │ [Texto completo](./material_base_q3_m4.md)
 
 ---
 

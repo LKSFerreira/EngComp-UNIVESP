@@ -1,4 +1,4 @@
-# Quinzena 02 — Prompts e Escrita Acadêmica com IA
+# Quinzena 02 — Por dentro dos Modelos de Linguagem de Grande Escala (LLMs): a metacognição da alucinação
 
 > ⚡ **MODO MÍNIMO (dia ruim de TDAH):** Assista 1 vídeo (M2) + responda P1 abaixo. Só isso. Amanhã você completa.
 
@@ -78,10 +78,10 @@ Após o processo de tokenização, aplica-se o Embedding, que é a vetorização
 ## 5. Leituras e Material de Apoio
 
 * **E-books e Apostilas Oficiais UNIVESP:**
-  * [E-book Módulo 1](./Q2_M1_e-book-1.pdf) │ [Apostila M1](./COM170_apostila_quinzena2_M1.pdf)
-  * [E-book Módulo 2](./Q2_M2_visual.pdf) │ [Apostila M2](./COM170_apostila_quinzena2_M2.pdf)
-  * [E-book Módulo 3](./Q2_M3_e-book_visual.pdf) │ [Apostila M3](./COM170_apostila_quinzena2_M3.pdf)
-  * [E-book Módulo 4](./Q2_M4_e-book_visual.pdf) │ [Apostila M4](./COM170_apostila_quinzena2_M4.pdf)
+  * [E-book Módulo 1](./Q2_M1_e-book-1.pdf) │ [Apostila M1](./COM170_apostila_quinzena2_M1.pdf) │ [Texto completo](./material_base_q2_m1.md)
+  * [E-book Módulo 2](./Q2_M2_visual.pdf) │ [Apostila M2](./COM170_apostila_quinzena2_M2.pdf) │ [Texto completo](./material_base_q2_m2.md)
+  * [E-book Módulo 3](./Q2_M3_e-book_visual.pdf) │ [Apostila M3](./COM170_apostila_quinzena2_M3.pdf) │ [Texto completo](./material_base_q2_m3.md)
+  * [E-book Módulo 4](./Q2_M4_e-book_visual.pdf) │ [Apostila M4](./COM170_apostila_quinzena2_M4.pdf) │ [Texto completo](./material_base_q2_m4.md)
 
 ---
 

@@ -34,11 +34,12 @@ graph TD
 
 ### 🎥 Videoaula 2: Quem recebeu a decisão
 * **Acesso:** [Assistir no YouTube (11 min)](https://www.youtube.com/watch?v=ghtwIqVLDNI)
+* **Versão com Libras:** [Assistir no YouTube (versão com Libras)](https://www.youtube.com/watch?v=7IYVx_CUAis)
 * **Tema central:** A análise de uma recusa automatizada e o erro conceitual mais frequente: confundir quem opera o sistema (*usuário*) com quem recebe as consequências da decisão (*afetado*).
 
 ### 📚 Material de Apoio Oficial
 * **E-book (Versão Visual):** [Q6_M2-E-book.pdf](./Q6_M2-E-book.pdf) *(Produzido com Inteligência Artificial - ChatGPT 5.5)*
-* **Apostila (Versão Acessível):** [COM170_apostila_quinzena6_M2.pdf](./COM170_apostila_quinzena6_M2.pdf)
+* **Apostila (Versão Acessível):** [COM170_apostila_quinzena6_M2.pdf](./COM170_apostila_quinzena6_M2.pdf) │ **Texto completo:** [material_base_q6_m2.md](./material_base_q6_m2.md)
 
 ---
 

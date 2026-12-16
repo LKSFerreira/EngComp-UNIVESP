@@ -28,11 +28,12 @@ Em seguida, aborda-se a restrição prática mais comum do estudante: **o tempo 
 
 ### 🎥 Videoaula 4: O que a síntese deixa fora, e como decidir o que conferir
 * **Acesso:** [Assistir no YouTube (12 min)](https://www.youtube.com/watch?v=CiA8wRR_D5c)
+* **Versão com Libras:** [Assistir no YouTube (versão com Libras)](https://www.youtube.com/watch?v=l9ClRGHWkPM)
 * **Tema central:** Três afirmações geradas por síntese de IA, quarenta minutos restantes até a entrega e tempo hábil para abrir e conferir apenas uma. O professor demonstra como ordenar a prioridade pela consequência do erro.
 
 ### 📚 Material de Apoio Oficial
 * **E-book (Versão Visual):** [Q5_M4-E-book.pdf](./Q5_M4-E-book.pdf) *(Produzido com IA - ChatGPT 5.5)*
-* **Apostila (Versão Acessível):** [COM170_apostila_quinzena5_M4.pdf](./COM170_apostila_quinzena5_M4.pdf)
+* **Apostila (Versão Acessível):** [COM170_apostila_quinzena5_M4.pdf](./COM170_apostila_quinzena5_M4.pdf) │ **Texto completo:** [material_base_q5_m4.md](./material_base_q5_m4.md)
 
 ---
 

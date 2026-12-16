@@ -80,10 +80,10 @@ Após realizar as leituras e assistir às videoaulas, feche tudo e responda:
 ## 5. Leituras e Material de Apoio
 
 * **E-books e Apostilas Oficiais UNIVESP:**
-  - **Módulo 1:** E-book [Q6_M1-E-book.pdf](./Q6_M1-E-book.pdf) (Visual) │ Apostila [COM170_apostila_quinzena6_M1.pdf](./COM170_apostila_quinzena6_M1.pdf) (Acessível)
-  - **Módulo 2:** E-book [Q6_M2-E-book.pdf](./Q6_M2-E-book.pdf) (Visual) │ Apostila [COM170_apostila_quinzena6_M2.pdf](./COM170_apostila_quinzena6_M2.pdf) (Acessível)
-  - **Módulo 3:** E-book [Q6_M3-E-book.pdf](./Q6_M3-E-book.pdf) (Visual) │ Apostila [COM170_apostila_quinzena6_M3.pdf](./COM170_apostila_quinzena6_M3.pdf) (Acessível)
-  - **Módulo 4:** E-book [Q6_M4-E-book.pdf](./Q6_M4-E-book.pdf) (Visual) │ Apostila [COM170_apostila_quinzena6_M4.pdf](./COM170_apostila_quinzena6_M4.pdf) (Acessível)
+  - **Módulo 1:** E-book [Q6_M1-E-book.pdf](./Q6_M1-E-book.pdf) (Visual) │ Apostila [COM170_apostila_quinzena6_M1.pdf](./COM170_apostila_quinzena6_M1.pdf) (Acessível) │ Texto completo [material_base_q6_m1.md](./material_base_q6_m1.md)
+  - **Módulo 2:** E-book [Q6_M2-E-book.pdf](./Q6_M2-E-book.pdf) (Visual) │ Apostila [COM170_apostila_quinzena6_M2.pdf](./COM170_apostila_quinzena6_M2.pdf) (Acessível) │ Texto completo [material_base_q6_m2.md](./material_base_q6_m2.md)
+  - **Módulo 3:** E-book [Q6_M3-E-book.pdf](./Q6_M3-E-book.pdf) (Visual) │ Apostila [COM170_apostila_quinzena6_M3.pdf](./COM170_apostila_quinzena6_M3.pdf) (Acessível) │ Texto completo [material_base_q6_m3.md](./material_base_q6_m3.md)
+  - **Módulo 4:** E-book [Q6_M4-E-book.pdf](./Q6_M4-E-book.pdf) (Visual) │ Apostila [COM170_apostila_quinzena6_M4.pdf](./COM170_apostila_quinzena6_M4.pdf) (Acessível) │ Texto completo [material_base_q6_m4.md](./material_base_q6_m4.md)
 * **Modelos e Guias Oficiais de Atividades (Semana 2):**
   - **Módulo 6 (Portfólio Individual):** Guia Oficial [Q6_M5-template-individual.pdf](./Q6_M5-template-individual.pdf)
   - **Módulo 7 (Parecer da Comissão):** Guia Oficial [Q6_M5-template-grupo.pdf](./Q6_M5-template-grupo.pdf)

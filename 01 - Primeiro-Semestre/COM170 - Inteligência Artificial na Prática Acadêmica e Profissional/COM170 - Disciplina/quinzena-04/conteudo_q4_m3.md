@@ -32,7 +32,8 @@ Reconhecer qual limite está em jogo define a sua reação:
 ## 📺 2. Videoaula e Material-Base
 
 ### 🎥 Videoaula 3: Os Três Limites Estruturais do Contexto
-* **Acesso:** [Assistir no YouTube (Prof. José Avelino Placca)](https://www.youtube.com/watch?v=wrPK5EUjOlc) *(Tema abordado na videoaula de fundamentos estruturais)*
+* **Acesso:** [Assistir no YouTube (Prof. José Avelino Placca)](https://www.youtube.com/watch?v=3qtcb1hp9To) *(Tema abordado na videoaula de fundamentos estruturais)*
+* **Versão sem Libras:** [Assistir no YouTube (versão sem libras)](https://www.youtube.com/watch?v=E_DQY8bph-k)
 * **Síntese:** Um modelo de linguagem opera exclusivamente sobre duas fontes:
   1. O que foi apreendido durante o treinamento estatístico prévio;
   2. O que está presente na janela de contexto da sessão ativa.  
@@ -40,7 +41,7 @@ Reconhecer qual limite está em jogo define a sua reação:
 
 ### 📚 Material de Apoio Oficial
 * **E-book (Versão Visual):** [Q4_M3-E-book.pdf](./Q4_M3-E-book.pdf)
-* **Apostila (Versão Acessível):** [COM170_apostila_quinzena4_M3.pdf](./COM170_apostila_quinzena4_M3.pdf)
+* **Apostila (Versão Acessível):** [COM170_apostila_quinzena4_M3.pdf](./COM170_apostila_quinzena4_M3.pdf) │ **Texto completo:** [material_base_q4_m3.md](./material_base_q4_m3.md)
 
 ---
 

@@ -147,11 +147,12 @@ Ao invés de responder a manchetes genéricas, decompõe-se a função em suas a
 
 ### 🎥 Videoaula 1: Da Manchete à Taxonomia Bailey
 * **Acesso:** [Assistir no YouTube (Da Manchete à Taxonomia Bailey)](https://www.youtube.com/watch?v=y94_bMWTiWA)
+* **Versão sem Libras:** [Assistir no YouTube (versão sem libras)](https://www.youtube.com/watch?v=MC4q4hgqsBU)
 * **Ideia Central:** Desconstruir a polarização e adotar a taxonomia desenvolvida por Diane Bailey para classificar o impacto da automação nas competências humanas em quatro categorias analíticas.
 
 ### 📚 Material de Apoio Oficial
 * **E-book (Versão Visual):** [Q3_M1-E-book.pdf](./Q3_M1-E-book.pdf)
-* **Apostila (Versão Acessível):** [COM170_apostila_quinzena3_M1.pdf](./COM170_apostila_quinzena3_M1.pdf)
+* **Apostila (Versão Acessível):** [COM170_apostila_quinzena3_M1.pdf](./COM170_apostila_quinzena3_M1.pdf) │ **Texto completo:** [material_base_q3_m1.md](./material_base_q3_m1.md)
 
 ---
 

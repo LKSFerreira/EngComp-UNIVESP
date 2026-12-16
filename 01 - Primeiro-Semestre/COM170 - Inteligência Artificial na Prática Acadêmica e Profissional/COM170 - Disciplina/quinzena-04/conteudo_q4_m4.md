@@ -37,11 +37,12 @@ O **Ciclo Estruturado** substitui a tentativa e erro aleatória pelo diagnóstic
 
 ### 🎥 Videoaula 4: O Ciclo de Iteração Estruturada
 * **Acesso:** [Assistir no YouTube (Prof. José Avelino Placca)](https://www.youtube.com/watch?v=Dh5vPyvbZMs)
+* **Versão sem Libras:** [Assistir no YouTube (versão sem libras)](https://www.youtube.com/watch?v=CvZcRlEO9wU)
 * **Síntese:** Apresenta o fluxo metódico de refinamento em três etapas. Em vez de regenerar o texto cegamente, o estudante atua como auditor, identificando a causa raiz da inconsistência e aplicando correções incrementais e localizadas.
 
 ### 📚 Material de Apoio Oficial
 * **E-book (Versão Visual):** [Q4_M4-E-book.pdf](./Q4_M4-E-book.pdf)
-* **Apostila (Versão Acessível):** [COM170_apostila_quinzena4_M4.pdf](./COM170_apostila_quinzena4_M4.pdf)
+* **Apostila (Versão Acessível):** [COM170_apostila_quinzena4_M4.pdf](./COM170_apostila_quinzena4_M4.pdf) │ **Texto completo:** [material_base_q4_m4.md](./material_base_q4_m4.md)
 
 ---
 

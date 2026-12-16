@@ -35,11 +35,12 @@ graph TD
 
 ### 🎥 Videoaula 4: A mesma jarra não enche os dois copos
 * **Acesso:** [Assistir no YouTube (12 min)](https://www.youtube.com/watch?v=9Ecd3Xmciew)
+* **Versão com Libras:** [Assistir no YouTube (versão com Libras)](https://www.youtube.com/watch?v=tX60_8Jl5o4)
 * **Tema central:** Uma central de atendimento ao cliente tornou-se estatisticamente mais rápida, mas a investigação revela o custo oculto: o abandono sistemático dos casos complexos e das pessoas mais vulneráveis.
 
 ### 📚 Material de Apoio Oficial
 * **E-book (Versão Visual):** [Q6_M4-E-book.pdf](./Q6_M4-E-book.pdf) *(Produzido com Inteligência Artificial - ChatGPT 5.5)*
-* **Apostila (Versão Acessível):** [COM170_apostila_quinzena6_M4.pdf](./COM170_apostila_quinzena6_M4.pdf)
+* **Apostila (Versão Acessível):** [COM170_apostila_quinzena6_M4.pdf](./COM170_apostila_quinzena6_M4.pdf) │ **Texto completo:** [material_base_q6_m4.md](./material_base_q6_m4.md)
 
 ---
 
