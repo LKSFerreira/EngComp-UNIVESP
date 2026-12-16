@@ -7,36 +7,23 @@
 
 ## Disciplina Ativa
 
-**COM170 — IA na Prática Acadêmica e Profissional**
-
-## Quinzena Atual
-
-📂 **[COM170 — Quinzena 03: Pesquisa, Leitura Mediada e Integridade](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-03/quinzena-03.md>)**
-
-> 🚨 **COM170 QUINZENA 03 (17/08/2026 a 30/08/2026):**  
-> ⭐ **PRAZO DA ATIVIDADE INDIVIDUAL (MÓDULO 4):** **DOMINGO, 23 DE AGOSTO DE 2026 (23/08/2026) ÀS 23H59**  
-> _(Entregar a atividade individual até domingo libera seu acesso ao grupo na 2ª semana)_  
-> 🔗 Caderno: **[Quinzena 03](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-03/quinzena-03.md>)**
+**Nenhuma definida.** A **COM170 — IA na Prática Acadêmica e Profissional** foi finalizada (8 quinzenas, revisão oficial na Quinzena 8). A **DPA005 — Disciplina Paulista de Acessibilidade e Inclusão** também está concluída, com certificado emitido.
 
 ## ⚡ Sua Próxima Ação
 
-| #   | O quê                                         | Tempo  | Feito? |
-| --- | --------------------------------------------- | ------ | ------ |
-| 1   | Estudo de Fundamentos & Leitura do Módulo 1   | 25 min | ☐      |
-| 2   | Assistir videoaulas do Módulo 2               | 25 min | ☐      |
-| 3   | Responder Active Recall e Quizzes do Módulo 3 | 15 min | ☐      |
+| #   | O quê                                                                 | Tempo  | Feito? |
+| --- | --------------------------------------------------------------------- | ------ | ------ |
+| 1   | Registrar a nota e o resultado da prova da COM170 no [README da disciplina](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/README.md>) | 10 min | ☐      |
+| 2   | Escolher a próxima disciplina do [1º Semestre](<./01 - Primeiro-Semestre/>) | 10 min | ☐      |
+| 3   | Abrir o `semana-01.md` da disciplina escolhida e ler a Estrutura       | 15 min | ☐      |
 
-> Quando terminar: marque ☐ → ☑, atualize o progresso no README da disciplina.
+> Quando terminar: marque ☐ → ☑ e atualize o progresso no README da disciplina e no [painel da raiz](./README.md).
 
 ---
 
 ## 📋 Revisões Pendentes (Repetição Espaçada)
 
-| Revisão | Disciplina | Semana / Quinzena | Prazo |
-| ------- | ---------- | ----------------- | :---: |
-| 1ª Revisão (1d) | COM170 | [Quinzena 03](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-03/quinzena-03.md>) | **23/08/2026** |
-| 2ª Revisão (3d) | COM170 | [Quinzena 03](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-03/quinzena-03.md>) | 25/08/2026 |
-| 3ª Revisão (7d) | COM170 | [Quinzena 03](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-03/quinzena-03.md>) | 29/08/2026 |
+> ✅ **Nenhuma revisão pendente.** Todas as revisões da COM170 (AIA e Quinzenas 1 a 8) estão registradas como feitas no [painel da raiz](./README.md).
 
 > As revisões aparecerão aqui conforme você completar semanas.
 > Regra: 1 dia → 3 dias → 7 dias (encerra definitivamente em 7 dias).
@@ -55,4 +42,4 @@
 
 ---
 
-_Última atualização: Quinzena 03 — Bimestre Ímpar — 1º Semestre_
+_Última atualização: 16/12/2026 — COM170 e DPA005 concluídas — 1º Semestre_

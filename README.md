@@ -14,17 +14,18 @@
 ## 📊 Painel de Progresso
 
 ```
-Curso Geral         [                    ]   0%  (0/51 disciplinas aprovadas)
-Semestre Atual      [                    ]   0%  (1º Semestre — Bimestre Ímpar)
+Curso Geral         [                    ]   2%  (1/51 disciplinas concluídas — 80h de 4.400h)
+Semestre Atual      [████                ]  20%  (1º Semestre — 1 de 6 disciplinas concluídas: COM170)
 ```
 
-**Disciplina Ativa:** COM170 — Inteligência Artificial na Prática Acadêmica e Profissional
+**Última disciplina concluída:** COM170 — Inteligência Artificial na Prática Acadêmica e Profissional  
+**Disciplina Ativa:** nenhuma definida (próxima a escolher no 1º Semestre)
 
 ---
 
 ## 📋 Revisões Pendentes (Repetição Espaçada)
 
-> Preencha aqui as revisões conforme completar semanas.
+> Preencha aqui as revisões conforme completar semanas. **Situação atual:** nenhuma revisão pendente (COM170 finalizada).
 > Regra: revisar **1 dia → 3 dias → 7 dias** após completar (encerra definitivamente em 7 dias).
 
 | # | Disciplina | Semana / Quinzena | Completada / Iniciada em | Rev 1d | Rev 3d | Rev 7d |
@@ -35,7 +36,12 @@ Semestre Atual      [                    ]   0%  (1º Semestre — Bimestre Ímp
 | 4 | COM170 | [AIA — Semana 04](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/AIA - Ambientação e Integração Acadêmica/semana-04/semana-04.md>) | 16/07 | 17/07 ☑ | 19/07 ☑ | 23/07 ☑ |
 | 5 | COM170 | [Quinzena 01](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-01/quinzena-01.md>) | 26/07 | 27/07 ☑ | 29/07 ☑ | 02/08 ☑ |
 | 6 | COM170 | [Quinzena 02](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-02/quinzena-02.md>) | 09/08 | 10/08 ☑ | 12/08 ☑ | 16/08 ☑ |
-| 7 | COM170 | [Quinzena 03](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-03/quinzena-03.md>) | 22/08 | 23/08 ☐ | 25/08 ☐ | 29/08 ☐ |
+| 7 | COM170 | [Quinzena 03](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-03/quinzena-03.md>) | 22/08 | 23/08 ☑ | 25/08 ☑ | 29/08 ☑ |
+| 8 | COM170 | [Quinzena 04](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-04/quinzena-04.md>) | 06/09 | 07/09 ☑ | 09/09 ☑ | 13/09 ☑ |
+| 9 | COM170 | [Quinzena 05](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-05/quinzena-05.md>) | 20/09 | 21/09 ☑ | 23/09 ☑ | 27/09 ☑ |
+| 10 | COM170 | [Quinzena 06](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-06/quinzena-06.md>) | 04/10 | 05/10 ☑ | 07/10 ☑ | 11/10 ☑ |
+| 11 | COM170 | [Quinzena 07](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-07/quinzena-07.md>) | 18/10 | 19/10 ☑ | 21/10 ☑ | 25/10 ☑ |
+| 12 | COM170 | [Quinzena 08](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-08/quinzena-08.md>) | 20/11 | 21/11 ☑ | 23/11 ☑ | 27/11 ☑ |
 
 > Quando completar uma semana: adicione uma linha, calcule as datas, e marque ☐ → ☑ conforme revisar.
 
