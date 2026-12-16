@@ -6,6 +6,7 @@
 #     "lxml>=5.3.0",
 #     "markdownify>=0.14.1",
 #     "python-dotenv>=1.0.1",
+#     "pymupdf4llm>=0.0.17",
 # ]
 # ///
 """Extrator reutilizável de disciplinas do Ambiente Virtual de Aprendizagem (AVA) UNIVESP.
@@ -20,6 +21,10 @@ o conteúdo em arquivos Markdown limpos e anexos locais.
 
     uv run tools/extrair_ava.py --modo piloto
     uv run tools/extrair_ava.py --modo completo --curso DPA005
+    uv run tools/extrair_ava.py --modo completo --curso COM170 --saida "<pasta-de-staging>"
+
+Disciplinas organizadas em quinzenas (como a COM170) são detectadas automaticamente e
+tratadas por ``tools/extrair_ava_quinzenas.py``; o fluxo em semanas permanece inalterado.
 
 .. note::
    As credenciais são lidas exclusivamente do arquivo ``.env`` na raiz do projeto
@@ -1656,6 +1661,11 @@ def construir_parser_cli() -> argparse.ArgumentParser:
         help="Lista ou intervalo de semanas quando --modo=semanas (ex.: '2-8' ou '1,3,5').",
     )
     parser.add_argument(
+        "--quinzenas",
+        default=None,
+        help="Lista ou intervalo de quinzenas para disciplinas em quinzenas (ex.: '8' ou '1-8').",
+    )
+    parser.add_argument(
         "--curso",
         default=None,
         help="Código da disciplina alvo (padrão: AVA_CURSO_ALVO do .env).",
@@ -1717,7 +1727,9 @@ def main() -> int:
     else:
         diretorio_saida = raiz_repositorio / f"extracao-{gerar_slug_arquivo(curso_alvo)}"
 
-    if argumentos.modo == "piloto":
+    if argumentos.quinzenas:
+        semanas_selecionadas = interpretar_semanas(argumentos.quinzenas)
+    elif argumentos.modo == "piloto":
         semanas_selecionadas = {1}
     elif argumentos.modo == "completo":
         semanas_selecionadas = set(range(1, 20))
@@ -1748,7 +1760,16 @@ def main() -> int:
             f"({len(curso.secoes)} seções oficiais)."
         )
 
-        extrator = ExtratorDisciplinaAva(cliente, curso, configuracao)
+        sys.modules.setdefault("extrair_ava", sys.modules[__name__])
+        from extrair_ava_quinzenas import ExtratorQuinzenasAva, eh_curso_em_quinzenas
+
+        if eh_curso_em_quinzenas(curso):
+            if argumentos.quinzenas and argumentos.modo == "piloto":
+                configuracao.modo = "semanas"
+            print("Layout em quinzenas detectado; usando extrator de quinzenas.")
+            extrator = ExtratorQuinzenasAva(cliente, curso, configuracao)
+        else:
+            extrator = ExtratorDisciplinaAva(cliente, curso, configuracao)
         resultado = extrator.executar()
 
     print(

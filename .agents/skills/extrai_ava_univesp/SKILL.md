@@ -64,10 +64,30 @@ A extração gera uma estrutura plana, sem excesso de subdiretórios, concentran
      - Preservação integral de arquivos `caderno.md` pré-existentes.
      - Caso o curso no Moodle possua formato de seção diferente (ex.: quinzenas ou módulos temáticos em vez de semanas), adaptar o parser em `tools/extrair_ava.py` preservando a mesma filosofia de estrutura plana.
 
+# Cursos em Quinzenas (ex.: `COM170`)
+
+Quando o curso usa o layout em quinzenas (seções "Q1 Módulo 1", "Q8 Revisão para a prova", subseções delegadas), o `tools/extrair_ava.py` detecta o formato automaticamente e delega para `tools/extrair_ava_quinzenas.py`. Os cursos em semanas (como `DPA005`) seguem o fluxo anterior sem nenhuma alteração.
+
+- **Use sempre uma pasta de staging em `--saida`** (fora do repositório ou em área temporária) quando já existir conteúdo manual. `COM170` não está em `MAPA_DESTINO_PADRAO` de propósito. Depois compare o staging com o conteúdo existente e mescle apenas o que faltar, sem substituir o material autoral.
+  ```bash
+  uv run tools/extrair_ava.py --modo completo --curso COM170 --saida "pasta/de/staging"
+  uv run tools/extrair_ava.py --modo piloto --quinzenas 8 --curso COM170 --saida "pasta/de/staging"   # só a Quinzena 8
+  ```
+- **Argumento `--quinzenas`:** aceita listas e intervalos (ex.: `3-5`, `1,8`); no modo piloto restringe a extração às quinzenas informadas.
+- **Saída por quinzena:** `ava_introducao.md`, `ava_m1.md` a `ava_m7.md`, `ava_revisao.md` (Quinzena 8), `material_base_qN_mK.md` (texto das apostilas acessíveis), `anexos/`, `anexos_md/` e `INDICE_EXTRACAO.md`. Cada arquivo traz a legenda de siglas na primeira ocorrência.
+- **Vídeos:** o extrator registra a versão com Libras (embed do YouTube) e a versão sem Libras (botão "Vídeo sem libras"), além de slides em PDF e download em MP4 quando existirem.
+- **Limites conhecidos:**
+  - E-books visuais só com imagem não têm camada de texto; PDFs acima de 20 MB não são baixados (o aviso aparece no terminal).
+  - PDFs com texto sobreposto/corrompido (muitas marcas `~~`) não são convertidos para Markdown (ex.: slides da Quinzena 8).
+  - Atividades SCORM, quizzes e workshops só têm a descrição da página (`#intro`) extraída; o conteúdo real fica em `player.php` e exige iniciar tentativa, o que é proibido.
+- **Dependência adicional:** `pymupdf4llm` (declarada nos metadados PEP 723 do script, instalada pelo `uv`).
+- **Testes:** `uv run tools/test_extrair_ava_quinzenas.py` (testes puros, sem acesso à rede).
+- **Regressão:** ao alterar o extrator, gerar `DPA005` com `--modo completo --sem-anexos` antes e depois e comparar os arquivos (a saída deve ser idêntica, exceto horários de extração).
+
 # Restrições
 
 - **Segurança de Credenciais:** É **estritamente proibido** ler, exibir, registrar em log ou copiar o conteúdo real de `.env` no chat ou nos arquivos gerados.
-- **Somente Leitura em Atividades Avaliativas (`mod/quiz`):** O extrator deve apenas consultar a página informativa da atividade (`view.php`). É **proibido** iniciar tentativas, enviar formulários de quiz ou publicar mensagens em fóruns.
+- **Somente Leitura em Atividades Avaliativas (`mod/quiz`, `mod/scorm`, `mod/workshop`):** O extrator deve apenas consultar a página informativa da atividade (`view.php`). É **proibido** iniciar tentativas, abrir `player.php`, enviar formulários de quiz ou publicar mensagens em fóruns.
 - **Preservação Autoral:** Nunca sobrescrever nem apagar arquivos `caderno.md` contendo anotações ou respostas do estudante.
 - **Gerenciamento Exclusivo com `uv`:** Executar sempre via `uv run tools/extrair_ava.py`, sem utilizar `pip` ou `virtualenv` diretamente.
 - **Expansão de Siglas:** Todo documento Markdown gerado deve expandir siglas na primeira ocorrência (ex.: *Ambiente Virtual de Aprendizagem (AVA)*, *Universidade Virtual do Estado de São Paulo (UNIVESP)*, *Portable Document Format (PDF)*).
