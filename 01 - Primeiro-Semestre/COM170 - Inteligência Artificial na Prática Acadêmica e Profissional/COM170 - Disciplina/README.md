@@ -15,7 +15,7 @@ Cada Quinzena tem a duração de **2 semanas** e é estruturada rigorosamente em
  │  • M1: Leitura e Estudo de Fundamentos                           │
  │  • M2: Videoaulas e Aplicação Prática                            │
  │  • M3: Quizzes e Testes de Conhecimento                          │
- │  • M4: Atividade Individual (⭐ PRAZO FIXO: 1º Domingo às 23h59)  │
+ │  • M4: Atividade Individual (⭐ PRAZO FIXO: 1º Domingo às 23h59) │
  └──────────────────────────────────────────────────────────────────┘
                                    │
                                    ▼
