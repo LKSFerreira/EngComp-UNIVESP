@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COM170 • Revisão guiada para a prova</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-linha">
+      <button id="btnInicio" class="topo-btn" aria-label="Ir para o início da trilha">☰ Trilha</button>
+      <div class="topo-info">
+        <span id="relogio" class="relogio">--:--</span>
+        <span id="restante" class="restante"></span>
+      </div>
+      <button id="btnPerdido" class="topo-btn perdido" aria-label="Estou perdido">Estou perdido</button>
+    </div>
+    <div class="progresso" role="progressbar" aria-label="Progresso geral">
+      <div id="barra" class="progresso-barra"></div>
+    </div>
+    <p id="barraTxt" class="progresso-txt"></p>
+  </header>
+
+  <main id="app" class="miolo" aria-live="polite"></main>
+
+  <div id="perdido" class="modal" hidden>
+    <div class="modal-caixa">
+      <h2>Tudo bem.</h2>
+      <p id="perdidoTxt"></p>
+      <button id="btnFechaPerdido" class="grande">Voltar ao que eu estava fazendo</button>
+    </div>
+  </div>
+
+  <script src="conteudo.js"></script>
+  <script src="questoes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
