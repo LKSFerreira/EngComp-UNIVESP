@@ -58,6 +58,7 @@ Semestre Atual      [████                ]  20%  (1º Semestre — 1 de 
 | [02 a 10](<./02 - Segundo-Semestre/>) | Semestres futuros |
 | [11 - Atividades Complementares](<./11 - Atividades-Complementares/>) | Horas extras (palestras, cursos) |
 | [12 - Colação de Grau](<./12 - Colacao-de-Grau/>) | Portfólio e documentação final |
+| [Cursos Complementares](./Cursos-Complementares/) | Cursos em paralelo à graduação: [CC50](<./Cursos-Complementares/CC50 - Ciência da Computação de Harvard/>) |
 | [Documents/](./Documents/) | PDFs institucionais oficiais |
 
 ---
