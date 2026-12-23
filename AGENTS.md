@@ -36,9 +36,8 @@ Este estudo usa `.agents/` como fonte oficial de regras, skills, workflows e tem
 1. `/.agents/rules/code.md`
 2. `/.agents/rules/workflow.md`
 3. `/.agents/rules/git.md`
-4. `/.agents/rules/docker.md`, quando Docker fizer parte do estudo
-5. `/.agents/rules/<linguagem>.md`, conforme `LINGUAGEM_PROJETO`
-6. `/.agents/workflows/<comando>.md`, quando um workflow for solicitado
+4. `/.agents/rules/<linguagem>.md`, conforme `LINGUAGEM_PROJETO`
+5. `/.agents/workflows/<comando>.md`, quando um workflow for solicitado
 
 ## Linguagem do projeto
 
