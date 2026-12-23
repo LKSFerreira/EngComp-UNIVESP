@@ -1,7 +1,7 @@
 # Semana 08 - Introdução a Conceitos de Computação
 
 ## 📺 Resumos das Videoaulas
-*Siga o padrão de resumo de videoaulas em [prompt.md](../../../prompt.md).*
+*Siga o padrão de resumo de videoaulas em [prompt.md](../../../../tools/prompts/prompt.md).*
 
 * **[0:00:00](link_do_video&t=0s)** – **Tópico Principal**
   * Explicação clara e sucinta do conceito chave da aula.

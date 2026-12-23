@@ -13,7 +13,7 @@ Esta pasta é o repositório oficial das atividades práticas da **Semana 2** da
    * **Regra Inegociável:** Anonimato rigoroso (sem nomes civis, Registro de Aluno ou identificadores pessoais no arquivo para a avaliação cega por pares).
    * **Guia Oficial:** [Q7_M5-template-individual.pdf](../Q7_M5-template-individual.pdf).
 
-2. **[Módulo 7: O Trabalho em Grupo - O Mapa dos Conselhos](./Portfolio_Grupo_Q7_M7.md)**
+2. **[Módulo 7: O Trabalho em Grupo - O Mapa dos Conselhos](<./Portfólio Grupo - Quinzena 7.pdf>)**
    * **Objetivo:** Confronto analítico das cartas e fichas individuais dos integrantes da equipe, categorização e quantificação dos conselhos (*MEU*, *ACEITO*, *MODIFICADO*, *RECUSADO*), elaboração do mapa conceitual de conexões e respostas fundamentadas às três questões da comissão.
    * **Local de Envio no AVA:** Laboratório de Revisão do Módulo 7 (postado pelo representante do grupo).
    * **Regra Inegociável:** Sem número de grupo ou nomes de estudantes.

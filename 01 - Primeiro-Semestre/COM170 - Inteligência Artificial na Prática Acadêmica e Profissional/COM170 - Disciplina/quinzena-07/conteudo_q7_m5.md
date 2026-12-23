@@ -3,7 +3,7 @@
 > **Disciplina:** COM170 - Inteligência Artificial na Prática Acadêmica e Profissional  
 > **Quinzena 07:** Autoria Assistida: Do Texto Genérico à Rastreabilidade Parágrafo por Parágrafo  
 > **Docente Responsável:** Prof. José Avelino Placca  
-> **Foco do Módulo 5:** Orientações gerais da produção prática da quinzena; definição da ferramenta de Inteligência Artificial (IA) e modelo; metodologia de rastreabilidade parágrafo por parágrafo; articulação do Portfólio Individual ([Módulo 6](./atividades_quinzenal/Portfolio_Individual_Q7_M6.md)) e da produção coletiva no [Módulo 7](./atividades_quinzenal/Portfolio_Grupo_Q7_M7.md).
+> **Foco do Módulo 5:** Orientações gerais da produção prática da quinzena; definição da ferramenta de Inteligência Artificial (IA) e modelo; metodologia de rastreabilidade parágrafo por parágrafo; articulação do Portfólio Individual ([Módulo 6](./atividades_quinzenal/Portfolio_Individual_Q7_M6.md)) e da produção coletiva no [Módulo 7](<./atividades_quinzenal/Portfólio Grupo - Quinzena 7.pdf>).
 
 ---
 

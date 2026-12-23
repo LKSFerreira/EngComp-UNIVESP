@@ -3,7 +3,7 @@
 > **Disciplina:** COM170 - Inteligência Artificial na Prática Acadêmica e Profissional  
 > **Quinzena 02:** Por dentro dos LLMs: a metacognição da alucinação  
 > **Docente Responsável:** Prof. José Avelino Placca  
-> **Origem:** conteúdo extraído do Ambiente Virtual de Aprendizagem (AVA) em 16/12/2026 e padronizado no formato dos demais módulos. O texto integral da leitura está em [material_base_q2_m5.md](./material_base_q2_m5.md).
+> **Origem:** conteúdo extraído do Ambiente Virtual de Aprendizagem (AVA) em 16/12/2026 e padronizado no formato dos demais módulos.
 
 > **Siglas usadas neste documento:** **IA** — Inteligência Artificial.
 

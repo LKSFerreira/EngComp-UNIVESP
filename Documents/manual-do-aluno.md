@@ -164,7 +164,7 @@ Para evitar desperdício de tempo enviando dúvidas para os locais errados:
 ## ♿ Acessibilidade e Inclusão
 
 A UNIVESP possui diretrizes e ferramentas de auxílio para alunos com deficiências ou necessidades especiais:
-* 📘 [Política Geral de Acessibilidade e Inclusão (PDF)](assets/docs/Política_Geral_Acessib_11_22.pdf)
+* 📘 [Política Geral de Acessibilidade e Inclusão (PDF)](https://apps.univesp.br/manual-do-aluno/assets/docs/Pol%C3%ADtica_Geral_Acessib_11_22.pdf)
 * 💡 Recursos Úteis: [vlibras](https://www.gov.br/governodigital/pt-br/vlibras) | Leitor de Telas [NVDA](https://www.nvaccess.org/download/) | [BibliON](https://bsp.org.br/biblion/) (Biblioteca Digital).
 
 ---
