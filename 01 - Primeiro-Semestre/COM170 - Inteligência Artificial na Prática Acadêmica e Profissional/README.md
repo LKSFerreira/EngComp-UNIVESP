@@ -42,8 +42,10 @@ O espaço virtual da disciplina no AVA é organizado em **duas grandes partes**:
 | Componente | Peso | Nota | Status |
 |------------|------|------|--------|
 | Atividades Semanais (AVA) | 40% | — | Concluídas |
-| Prova Presencial | 60% | — | Pendente |
+| Prova Presencial | 60% | — | Encerrada |
 | **Média Final** | **100%** | **—** | **—** |
+
+> Notas não são publicadas neste repositório; consulte o portal do aluno.
 
 > Aprovação: média ≥ 5,0. Caso contrário, exame final disponível.
 

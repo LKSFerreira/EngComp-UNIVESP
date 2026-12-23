@@ -13,7 +13,7 @@
 
 | #   | O quê                                                                 | Tempo  | Feito? |
 | --- | --------------------------------------------------------------------- | ------ | ------ |
-| 1   | Registrar a nota e o resultado da prova da COM170 no [README da disciplina](<./01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/README.md>) | 10 min | ☐      |
+| 1   | Conferir o resultado da COM170 no portal do aluno (notas não entram neste repositório) | 10 min | ☑      |
 | 2   | Escolher a próxima disciplina do [1º Semestre](<./01 - Primeiro-Semestre/>) | 10 min | ☐      |
 | 3   | Abrir o `semana-01.md` da disciplina escolhida e ler a Estrutura       | 15 min | ☐      |
 

@@ -18,7 +18,8 @@ Curso Geral         [                    ]   2%  (1/51 disciplinas concluídas �
 Semestre Atual      [████                ]  20%  (1º Semestre — 1 de 6 disciplinas concluídas: COM170)
 ```
 
-**Última disciplina concluída:** COM170 — Inteligência Artificial na Prática Acadêmica e Profissional  
+**Última disciplina da grade concluída:** COM170 — Inteligência Artificial na Prática Acadêmica e Profissional  
+**Disciplina de extensão concluída:** DPA005 — Disciplina Paulista de Acessibilidade e Inclusão (80h; fora da contagem das 51 disciplinas)  
 **Disciplina Ativa:** nenhuma definida (próxima a escolher no 1º Semestre)
 
 ---
@@ -79,6 +80,12 @@ Semestre Atual      [████                ]  20%  (1º Semestre — 1 de 
 | 4 | SOC100 | [Ética, Cidadania e Sociedade](<./01 - Primeiro-Semestre/SOC100 - Ética, Cidadania e Sociedade/>) | 40h | Ímpar | `A Cursar` | `[                    ]` 0% | — |
 | 5 | MMB002 | [Matemática Básica](<./01 - Primeiro-Semestre/MMB002 - Matemática Básica/>) | 80h | Par | `A Cursar` | `[                    ]` 0% | — |
 | 6 | INT100 | [Projetos e Métodos para a Produção do Conhecimento](<./01 - Primeiro-Semestre/INT100 - Projetos e Métodos para a Produção do Conhecimento/>) | 40h | Par | `A Cursar` | `[                    ]` 0% | — |
+
+**Disciplina de extensão cursada no período (fora da grade do PPC):**
+
+| Código | Disciplina | CH | Status | Progresso | Nota |
+|--------|------------|----|--------|-----------|------|
+| DPA005 | [Disciplina Paulista de Acessibilidade e Inclusão](<./01 - Primeiro-Semestre/DPA005 - Disciplina Paulista de Acessibilidade e Inclusão/>) | 80h | `Concluída` | `[████████████████████]` 100% | — |
 
 ---
 

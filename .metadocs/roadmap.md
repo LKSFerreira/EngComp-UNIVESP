@@ -6,15 +6,18 @@ Fonte de verdade sobre a progressão acadêmica e projetos práticos.
 
 - [x] **Configuração do Repositório e Instruções do Agente:** Estrutura `.agents/` e `.metadocs/` inicializada (`LINGUAGEM_PROJETO: Markdown`).
 - [x] **AIA — Ambientação e Integração Acadêmica:** Semanas 01 a 04 concluídas (100%).
-- [ ] **COM170 — IA na Prática Acadêmica e Profissional:**
-  - [x] **Quinzena 01 (Apresentação e Fundamentos da IA):** Concluída (Atividade individual e grupo finalizadas).
-  - [x] **Quinzena 02 (Prompts e Escrita Acadêmica com IA):** Concluída (Laboratórios interativos, portfólio individual e de grupo entregues).
-  - [ ] **Quinzena 03 (Pesquisa, Leitura Mediada e Integridade - 17/08 a 30/08/2026):**
-    - [ ] **Semana 1 (Base Individual):** Leitura de fundamentos (M1), videoaulas (M2), quizzes (M3) e Atividade Individual (M4) até **23/08/2026 às 23h59**.
-    - [ ] **Semana 2 (Laboratório e Fase Coletiva):** Problema da Quinzena (M5), Portfólio Individual (M6) e Trabalho em Grupo (M7).
+- [x] **COM170 — Inteligência Artificial (IA) na Prática Acadêmica e Profissional:** 8 quinzenas concluídas.
+  - [x] **Quinzena 01:** O que é (e o que não é) IA.
+  - [x] **Quinzena 02:** Por dentro dos Modelos de Linguagem de Grande Escala (LLMs): a metacognição da alucinação.
+  - [x] **Quinzena 03:** Competências em transformação: o que fica, o que muda, o que surge.
+  - [x] **Quinzena 04:** Engenharia de contexto como metodologia estruturada de pensamento.
+  - [x] **Quinzena 05:** IA na prática acadêmica.
+  - [x] **Quinzena 06:** Ética como estrutura.
+  - [x] **Quinzena 07:** Autoria assistida.
+  - [x] **Quinzena 08:** Revisão e preparação para a prova.
+- [x] **DPA005 — Disciplina Paulista de Acessibilidade e Inclusão (extensão):** Semanas 01 a 08 concluídas, com [certificado](<../01 - Primeiro-Semestre/DPA005 - Disciplina Paulista de Acessibilidade e Inclusão/geral/certificado.md>) emitido em 13/12/2026.
 
 ## 🚀 Próximos Passos
 
-1. [ ] Iniciar estudos da Quinzena 03: Leitura do M1 e videoaulas do M2.
-2. [ ] Preencher Active Recall e Resumo no caderno **[quinzena-03.md](<../01 - Primeiro-Semestre/COM170 - Inteligência Artificial na Prática Acadêmica e Profissional/COM170 - Disciplina/quinzena-03/quinzena-03.md>)**.
-3. [ ] Realizar e submeter a Atividade Individual (Módulo 4) até domingo, **23/08/2026 às 23h59**.
+1. [ ] Escolher a próxima disciplina do 1º Semestre (COM100, LET110, SOC100, MMB002 ou INT100).
+2. [ ] Abrir o `semana-01.md` da disciplina escolhida e ler a Estrutura.
