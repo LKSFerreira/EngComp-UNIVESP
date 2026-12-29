@@ -299,6 +299,12 @@ def montar_bloco_topico(secao: Secao, topico: Topico, corpo: str, video: str | N
     origem = f"{ENDERECO_CURSO}/sections/{secao.identificador}/lessons/{topico.identificador}"
     partes = [f"## {topico.nome}", f"[Abrir na plataforma]({origem})"]
     if PADRAO_AULA.match(topico.nome):
+        paragrafos = corpo.split("\n\n")
+        corpo = "\n\n".join(
+            paragrafo for paragrafo in paragrafos
+            if "materiais.estudarfora.org.br/curso-prep-" not in paragrafo.lower()
+            and not paragrafo.lstrip("* ").startswith("Gostou da aula? E se você fosse assistir ao vivo?")
+        )
         dublado = montar_endereco_dublado(secao.numero_modulo)
         if dublado:
             partes.append(f"▶️ **[Assistir à aula dublada em pt-BR]({dublado})**")

@@ -21,6 +21,19 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import extrair_cc50 as extrator
 
 
+class TestePublicidade(unittest.TestCase):
+    def test_remove_campanha_prep_e_preserva_material(self):
+        secao = criar_secoes(criar_topico(1, "Aula 0"), nome="Módulo 0: Scratch")[0]
+        corpo = (
+            "Material da aula\n\n**Gostou da aula? E se você fosse assistir ao vivo?**\n\n"
+            "[Prep](<https://materiais.estudarfora.org.br/curso-prep-graduacao/>)\n\nLegendas"
+        )
+        bloco = extrator.montar_bloco_topico(secao, secao.topicos[0], corpo)
+        self.assertIn("Material da aula\n\nLegendas", bloco)
+        self.assertNotIn("Gostou", bloco)
+        self.assertNotIn("curso-prep", bloco)
+
+
 def criar_topico(identificador: int, nome: str, concluido: object = True) -> dict:
     return {"id": identificador, "name": nome, "completed": concluido}
 
