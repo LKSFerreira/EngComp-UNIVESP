@@ -19,7 +19,7 @@
 |---|:-:|:-:|:-:|
 | [Introdução](./geral/) | — | 4/4 | 🟢 Completa |
 | [Nossos Canais](./geral/) | — | 3/3 | 🟢 Completa |
-| [Módulo 0: Scratch](./modulo-00-scratch/) | [Assistir](https://www.youtube.com/watch?v=GHZzYAy4NKA&list=PLXSX209johrU) | 1/4 | 🔵 Em andamento |
+| [Módulo 0: Scratch](./modulo-00-scratch/) | [Assistir](https://www.youtube.com/watch?v=GHZzYAy4NKA&list=PLXSX209johrU) | 4/4 | 🟢 Completa |
 | Módulo 1: C | [Assistir](https://www.youtube.com/watch?v=eepzDoovmAw&list=PLXSX209johrU) | 0/9 | ⚫ Pendente |
 | Módulo 2: Arrays | [Assistir](https://www.youtube.com/watch?v=vdCJU-1mB-A&list=PLXSX209johrU) | 0/8 | ⚫ Pendente |
 | Módulo 3: Algoritmos | [Assistir](https://www.youtube.com/watch?v=1dV61IMUwIc&list=PLXSX209johrU) | 0/8 | ⚫ Pendente |
